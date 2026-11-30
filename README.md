@@ -70,8 +70,8 @@ La respuesta debe indicar la versión 21.
 Abra una terminal en la carpeta donde desea guardar el proyecto y ejecute:
 
 ```bash
-git clone https://github.com/maed2006m/Inventario.git
-cd Inventario
+git clone https://github.com/juansanabria0607/Sistema-inventario-tienda-barrio.git
+cd Sistema-inventario-tienda-barrio
 ```
 
 El proyecto se puede abrir desde el IDE importándolo como un **proyecto Maven**. Verifique que el IDE esté usando Java 21.
